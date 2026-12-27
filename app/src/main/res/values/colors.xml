@@ -1,0 +1,14 @@
+<resources>
+    <color name="bg_dark">#0A0A0A</color>
+    <color name="card_dark">#161616</color>
+    <color name="accent_red">#D81E2C</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="gradient_top">#2B0000</color>
+    <color name="gradient_mid">#120000</color>
+    <color name="gradient_bottom">#000000</color>
+    <color name="crosshair_red">#FF3B30</color>
+    <color name="crosshair_green">#34C759</color>
+    <color name="crosshair_white">#FFFFFF</color>
+    <color name="crosshair_yellow">#FFD60A</color>
+</resources>
