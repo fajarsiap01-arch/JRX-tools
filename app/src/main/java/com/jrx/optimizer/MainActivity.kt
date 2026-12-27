@@ -63,10 +63,6 @@ class MainActivity : ComponentActivity() {
         shizukuRefresh?.invoke()
     }
 
-    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
-        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
-        if (requestCode == shizukuRequestCode) shizukuRefresh?.invoke()
-    }
 
     private fun requestShizukuAccess() {
         if (!Shizuku.pingBinder()) {
@@ -454,8 +450,8 @@ private fun SectionTitle(title: String) {
 }
 
 @Composable
-private fun ModuleCard(title: String, description: String, content: @Composable ColumnScope.() -> Unit) {
-    Column(Modifier.fillMaxWidth().background(
+private fun ModuleCard(title: String, description: String, modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) {
+    Column(modifier.fillMaxWidth().background(
         Brush.horizontalGradient(listOf(Red, Color(0xFF9A0A19))), RoundedCornerShape(19.dp)
     ).padding(16.dp)) {
         Text(title, color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.Bold)
